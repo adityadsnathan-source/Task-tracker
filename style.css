@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f0f2f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    width: 450px;
+    max-width: 92%;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px #00000010;
+}
+
+h1 {
+    color: #25243e;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #888;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6255ce;
+}
+
+button {
+    background: #6255ce;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4c40b5;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: #f7f7fb;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete-btn {
+    background: transparent;
+    color: #e35d6a;
+    padding: 5px 10px;
+}
+
+.delete-btn:hover {
+    background: #ffe5e5;
+}
+
+.progress-section {
+    margin-top: 25px;
+}
+
+.progress-track {
+    height: 8px;
+    background: #e8e6f4;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: #6255ce;
+    transition: width 0.3s ease;
+}
